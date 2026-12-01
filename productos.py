@@ -83,4 +83,23 @@ def modificar_producto(inventario):
 
     print("Producto modificado correctamente.")
 
+def eliminar_producto(inventario):
+    print("\n--- ELIMINAR PRODUCTO ---")
+
+    codigo = input("Ingrese el código del producto: ")
+    indice = buscar_indice(inventario, codigo)
+
+    if indice == -1:
+        print("Producto no encontrado.")
+        return
+
+    print("Producto encontrado:", inventario[indice][1])
+
+    confirmacion = input("¿Desea eliminar el producto? (S/N): ").upper()
+
+    if confirmacion == "S":
+        inventario.pop(indice)
+        print("Producto eliminado correctamente.")
+    else:
+        print("Eliminación cancelada.")
 

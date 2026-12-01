@@ -51,7 +51,7 @@ while opcion != "0":
         productos.modificar_producto(inventario)
 
     elif opcion == "5":
-        print("Has seleccionado eliminar producto")
+        productos.eliminar_producto(inventario)
 
     elif opcion == "6":
         print("Has seleccionado ordenar productos")
