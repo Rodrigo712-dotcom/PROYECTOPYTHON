@@ -43,7 +43,7 @@ while opcion != "0":
         print(inventario)
 
     elif opcion == "2":
-        print("Has seleccionado listar productos")
+        productos.listar_productos(inventario)
 
     elif opcion == "3":
         print("Has seleccionado buscar producto")
