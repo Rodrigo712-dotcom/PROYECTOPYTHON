@@ -40,7 +40,6 @@ while opcion != "0":
 
     if opcion == "1":
         productos.registrar_producto(inventario)
-        print(inventario)
 
     elif opcion == "2":
         productos.listar_productos(inventario)
@@ -49,7 +48,7 @@ while opcion != "0":
         print("Has seleccionado buscar producto")
 
     elif opcion == "4":
-        print("Has seleccionado modificar producto")
+        productos.modificar_producto(inventario)
 
     elif opcion == "5":
         print("Has seleccionado eliminar producto")
