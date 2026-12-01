@@ -1,3 +1,4 @@
+import productos
 
 def mostrar_menu():
     print("\n======================================")
@@ -29,6 +30,7 @@ def despedida():
     print(" Gracias por usar el sistema de inventario y ventas. ¡Hasta luego! ")
     print("===================================================================")
 
+inventario = []
 opcion = ""
 
 while opcion != "0":
@@ -37,7 +39,8 @@ while opcion != "0":
     opcion = solicitar_opcion()
 
     if opcion == "1":
-        print("Has seleccionado registrar producto")
+        productos.registrar_producto(inventario)
+        print(inventario)
 
     elif opcion == "2":
         print("Has seleccionado listar productos")
