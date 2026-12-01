@@ -1,8 +1,6 @@
-#Menú principal del sistema de inventario y ventas
-opcion = ""
 
-while opcion != "0":
-    print("======================================")
+def mostrar_menu():
+    print("\n======================================")
     print("    SISTEMA DE INVENTARIO Y VENTAS")
     print("======================================")
     print("1. Registrar producto")
@@ -18,22 +16,37 @@ while opcion != "0":
     print("0. Salir")
     print("======================================")
 
+def solicitar_opcion():
     opcion = input("Seleccione una opción: ")
 
     while opcion not in ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "0"]:
         opcion = input("Opción inválida, intente nuevamente: ")
-    
+
+    return opcion
+
+def despedida():
+    print("\n===================================================================")
+    print(" Gracias por usar el sistema de inventario y ventas. ¡Hasta luego! ")
+    print("===================================================================")
+
+opcion = ""
+
+while opcion != "0":
+
+    mostrar_menu()
+    opcion = solicitar_opcion()
+
     if opcion == "1":
         print("Has seleccionado registrar producto")
 
     elif opcion == "2":
         print("Has seleccionado listar productos")
-    
+
     elif opcion == "3":
         print("Has seleccionado buscar producto")
 
     elif opcion == "4":
-        print("Has seleccionado modificar producto")    
+        print("Has seleccionado modificar producto")
 
     elif opcion == "5":
         print("Has seleccionado eliminar producto")
@@ -54,5 +67,5 @@ while opcion != "0":
         print("Has seleccionado guardar informacion")
 
     elif opcion == "0":
-        print("Saliendo del sistema...")
+        despedida()
 
